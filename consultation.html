@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Консультации взрослых и подростков - Психологическая помощь</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <button class="hamburger-menu" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-links" id="navLinks">
+                <a href="/" class="nav-link">Главная</a>
+                <a href="/experience.html" class="nav-link">Опыт и образование</a>
+                <div class="nav-item">
+                    <a href="javascript:void(0)" class="nav-link active">Направления работы</a>
+                    <div class="nav-dropdown">
+                        <a href="/research.html" class="nav-dropdown-link">Глубинное исследование структуры личности</a>
+                        <a href="/therapy.html" class="nav-dropdown-link">Психоаналитическая терапия взрослых и подростков</a>
+                        <a href="/consultation.html" class="nav-dropdown-link">Консультации взрослых и подростков</a>
+                        <a href="/family.html" class="nav-dropdown-link">Консультирование детско-родительских отношений</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <script>
+        function toggleMenu() {
+            document.getElementById('navLinks').classList.toggle('active');
+        }
+        
+        document.addEventListener('click', function(event) {
+            const menu = document.getElementById('navLinks');
+            const hamburger = document.querySelector('.hamburger-menu');
+            if (!menu.contains(event.target) && !hamburger.contains(event.target)) {
+                menu.classList.remove('active');
+            }
+        });
+    </script>
+
+    <main>
+        <section class="experience-section">
+            <div class="container">
+                <h1 class="experience-title">Консультации взрослых и подростков</h1>
+
+                <div class="experience-card">
+                    <h2 class="experience-subtitle">Особенности индивидуального консультирования</h2>
+                    <p style="font-size: 1.05rem; line-height: 1.8; margin-bottom: 1.5rem; color: var(--text-dark);">Основные отличия индивидуальной работы с подростками от работы с детьми более младшего возраста связаны с установлением терапевтических отношений и целей работы с ребенком.</p>
+                    
+                    <p style="font-size: 1.05rem; line-height: 1.8; margin-bottom: 1.5rem; color: var(--text-dark);">Можно сказать, что установление терапевтических отношений с большинством подростков является более трудным, чем с младшими детьми, особенно если подросток не сам пришел к психологу, а его направил взрослый. Подросток изначально может не доверять психологу. Кроме того, у самого подростка чаще всего нет запроса на психологическую работу.</p>
+                </div>
+
+                <div class="experience-card">
+                    <h2 class="experience-subtitle">Процесс установления контакта</h2>
+                    <p style="font-size: 1.05rem; line-height: 1.8; margin-bottom: 1.5rem; color: var(--text-dark);">Подросток выработал те или иные защитные модели поведения, которые его самого устраивают, а не удовлетворяют только взрослых. Взрослые хотят его изменить, у самого подростка потребность в изменении отсутствует. А если учесть, что нередко для изменений необходимо столкнуться с глубокими, не всегда приятными чувствами, то подросток чаще всего прямо или косвенно отказывается от работы с психологом.</p>
+                    
+                    <p style="font-size: 1.05rem; line-height: 1.8; margin-bottom: 1.5rem; font-weight: 600; color: var(--primary-color);">Поэтому важнейшим этапом работы, занимающим иногда несколько месяцев, является установление терапевтических отношений или получение согласия подростка на работу.</p>
+                </div>
+
+                <div class="experience-card">
+                    <h2 class="experience-subtitle">Начало работы</h2>
+                    <h3 class="experience-subsection">Кто и в какой форме сообщает подростку о необходимости занятий?</h3>
+                    <p style="font-size: 1.05rem; line-height: 1.8; margin-bottom: 1.5rem; color: var(--text-dark);">Это делает взрослый, от которого исходит запрос. Взрослый может открыто изложить причину своего обращения к психологу, не добиваясь согласия с ней подростка, потому что, очевидно, он с ней не согласен. В некоторых случаях стоит сообщить подростку "легенду", т.е. не гнаться за правдой в полной объеме, потому что психологу необходимо занять по возможности отстраненную позицию от родителей.</p>
+                    
+                    <p style="font-size: 1.05rem; line-height: 1.8; margin-bottom: 1.5rem; color: var(--text-dark);">В случае категорического отказа подростка, можно попробовать договориться с ним о двух-трех встречах, например, сказать ему так: <em>"Я смогу с тобой познакомиться, а ты узнаешь, что такое занятия с психологом, и решишь, нужны они тебе или нет"</em>.</p>
+                </div>
+
+                <div class="experience-card">
+                    <h2 class="experience-subtitle">Организация встреч</h2>
+                    <h3 class="experience-subsection">Как определить продолжительность встречи?</h3>
+                    <p style="font-size: 1.05rem; line-height: 1.8; margin-bottom: 1.5rem; color: var(--text-dark);">Сначала стоит принять условия подростка и, если он настаивает на 15 или 20 мин занятий, можно с ним согласиться. Часто, начиная общаться с психологом, подросток забывает поставленные им ранее условия и находится в кабинете намного дольше. Но важно, принудив его к занятиям с психологом, дать ему возможность контролировать хотя бы временные рамки встречи. Это дает ему ощущение свободы, облегчает контакт.</p>
+                    
+                    <p style="font-size: 1.05rem; line-height: 1.8; margin-bottom: 1.5rem; color: var(--text-dark);">Также нужно не забыть очень подробно обсудить принцип конфиденциальности взаимоотношений с подростком. Он должен понять, что психолог не рассказывает маме о содержании занятий не потому, что добрый и хороший, а из-за того, что это может мешать работе.</p>
+                </div>
+
+                <div class="experience-card">
+                    <h2 class="experience-subtitle">Первые встречи</h2>
+                    <p style="font-size: 1.05rem; line-height: 1.8; margin-bottom: 1.5rem; color: var(--text-dark);">Большее значение имеет то, какие отношения между психологом и подростком будут складываться. Поэтому можно предлагать подростку формы работы, но постараться заниматься с ним тем, чем он захочет. Если подросток предпочитает играть, то стоит это делать. Если ему интересно говорить о машинах или компьютерах, психолог должен быть готов поддержать любой разговор.</p>
+                    
+                    <p style="font-size: 1.05rem; line-height: 1.8; margin-bottom: 1.5rem; font-weight: 600; color: var(--primary-color);">Ни в коем случае нельзя переводить разговор на рассказ о самом себе до тех пор, пока он сам этого не захочет.</p>
+                    
+                    <p style="font-size: 1.05rem; line-height: 1.8; color: var(--text-dark);">Можно сказать, что на первых встречах подростку предоставляется возможность удовлетворения каких-либо своих потребностей, а на фоне этого - возможность свободного проявления чувств, желаний.</p>
+                </div>
+
+                <div class="experience-card">
+                    <h2 class="experience-subtitle">Особенности поведения подростка</h2>
+                    <p style="font-size: 1.05rem; line-height: 1.8; margin-bottom: 1.5rem; color: var(--text-dark);">В процессе первых встреч возможны косвенные отказы от работы. Подростки приходят на встречу вдвоем или отказываются от них под предлогом нехватки времени. Иногда можно наблюдать демонстративное отталкивание подростком психолога, своеобразное провокационное поведение, которое на самом деле является предложением к взрослому "завоевать" подростка, проверкой того, а действительно ли взрослый принимает его любого.</p>
+                    
+                    <p style="font-size: 1.05rem; line-height: 1.8; color: var(--text-dark);">Такая ситуация трудна для психолога, требует наличия у него устойчивой позитивной Я-концепции, чтобы он не воспринял болезненно "уколы" подростка. Подростки могут иногда придумывать ложные обвинения в отношении психолога, к примеру о нарушении конфиденциальности. Здесь очень важно продолжать проявлять свое позитивное восприятие, не соглашаясь с выдвинутыми предположениями.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <h3 class="footer-title">Контакты</h3>
+                <div class="footer-contacts">
+                    <div class="footer-contact-item">
+                        <svg class="footer-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                        </svg>
+                        <a href="mailto:anya_7007@mail.ru">anya_7007@mail.ru</a>
+                    </div>
+                    <div class="footer-contact-item">
+                        <svg class="footer-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.223-.548.223l.188-2.85 5.18-4.68c.223-.198-.054-.308-.346-.11l-6.4 4.03-2.76-.918c-.6-.187-.612-.6.125-.89l10.782-4.156c.5-.18.943.11.78.89z"/>
+                        </svg>
+                        <a href="https://t.me/anna_shatskaia" target="_blank">@anna_shatskaia</a>
+                    </div>
+                </div>
+                <div class="footer-divider"></div>
+                <p class="footer-copyright">© 2025 Психологическая помощь</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

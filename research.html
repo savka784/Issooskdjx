@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Глубинное исследование структуры личности - Психологическая помощь</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <button class="hamburger-menu" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-links" id="navLinks">
+                <a href="/" class="nav-link">Главная</a>
+                <a href="/experience.html" class="nav-link">Опыт и образование</a>
+                <div class="nav-item">
+                    <a href="javascript:void(0)" class="nav-link active">Направления работы</a>
+                    <div class="nav-dropdown">
+                        <a href="/research.html" class="nav-dropdown-link">Глубинное исследование структуры личности</a>
+                        <a href="/therapy.html" class="nav-dropdown-link">Психоаналитическая терапия взрослых и подростков</a>
+                        <a href="/consultation.html" class="nav-dropdown-link">Консультации взрослых и подростков</a>
+                        <a href="/family.html" class="nav-dropdown-link">Консультирование детско-родительских отношений</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <script>
+        function toggleMenu() {
+            document.getElementById('navLinks').classList.toggle('active');
+        }
+        
+        document.addEventListener('click', function(event) {
+            const menu = document.getElementById('navLinks');
+            const hamburger = document.querySelector('.hamburger-menu');
+            if (!menu.contains(event.target) && !hamburger.contains(event.target)) {
+                menu.classList.remove('active');
+            }
+        });
+    </script>
+
+    <main>
+        <section class="experience-section">
+            <div class="container">
+                <h1 class="experience-title">Глубинное исследование структуры личности</h1>
+
+                <div class="experience-card">
+                    <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 1.5rem;">Интервью охватывает все основные сферы деятельности личности:</p>
+                    <ul class="experience-list">
+                        <li>работа, учёба, свободное время и отдых;</li>
+                        <li>межличностные отношения: дружеские, эмоционально близкие, любовные, сексуальные отношения;</li>
+                        <li>мир внутренних отношений с собой и другими людьми;</li>
+                        <li>активность защитных психических процессов;</li>
+                        <li>проявления агрессии и агрессивности к себе и другим;</li>
+                        <li>следование моральным и этическим ценностям.</li>
+                    </ul>
+                </div>
+
+                <div class="experience-card">
+                    <h2 class="experience-subtitle">Всё, что Вы хотели знать о себе, но боялись увидеть в зеркале:</h2>
+                    <ul class="experience-list">
+                        <li>Знаю ли я зачем работаю?</li>
+                        <li>Умею ли я отдыхать?</li>
+                        <li>Как устроены мои потаённые «чертоги» разума – защитные психические процессы?</li>
+                        <li>Грозит ли мне паранойя?</li>
+                        <li>Живёт ли во мне Нарцисс?</li>
+                        <li>Могу ли я быть гибким в меняющихся условиях?</li>
+                        <li>Мешает ли мне мой перфекционизм, если он есть?</li>
+                        <li>Обращаю ли я агрессию против себя?</li>
+                        <li>Манипулирую ли я другими людьми?</li>
+                    </ul>
+                    <p style="font-size: 1.05rem; line-height: 1.8; margin-top: 1.5rem; font-style: italic; color: var(--text-light);">Это только небольшая часть дорог, по которым нам предстоит пройти.</p>
+                </div>
+
+                <div class="experience-card">
+                    <h2 class="experience-subtitle">В результате проведения интервью Вы можете узнать:</h2>
+                    <ul class="experience-list">
+                        <li>общий уровень функционирования Вашей личности;</li>
+                        <li>устойчивость и колебания самооценки;</li>
+                        <li>особенности внутреннего восприятия других людей;</li>
+                        <li>привязанность и зависимости в эмоционально близких отношениях;</li>
+                        <li>организация работы защитных психических процессов;</li>
+                        <li>проявления агрессивности по отношению к себе или другим людям;</li>
+                        <li>следование моральным и этическим ценностям.</li>
+                    </ul>
+                </div>
+
+                <div class="experience-card">
+                    <h2 class="experience-subtitle">Мы рекомендуем интервью, если Вы:</h2>
+                    <ul class="experience-list">
+                        <li>задумываетесь о глубокой и продолжительной терапевтической работе;</li>
+                        <li>хотели бы максимально полно исследовать и узнать себя;</li>
+                        <li>задаётесь вопросом «с чего начать работу с психологом?»;</li>
+                        <li>находитесь в поиске себя, ищете пути самореализации;</li>
+                        <li>испытываете трудности в построении отношений с другими людьми.</li>
+                    </ul>
+                    <p style="font-size: 1.05rem; line-height: 1.8; margin-top: 1.5rem; color: var(--text-dark);">Интервью даёт возможность войти в сложный и увлекательный мир терапевтической работы, эмоционального и личностного роста.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <h3 class="footer-title">Контакты</h3>
+                <div class="footer-contacts">
+                    <div class="footer-contact-item">
+                        <svg class="footer-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                        </svg>
+                        <a href="mailto:anya_7007@mail.ru">anya_7007@mail.ru</a>
+                    </div>
+                    <div class="footer-contact-item">
+                        <svg class="footer-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.223-.548.223l.188-2.85 5.18-4.68c.223-.198-.054-.308-.346-.11l-6.4 4.03-2.76-.918c-.6-.187-.612-.6.125-.89l10.782-4.156c.5-.18.943.11.78.89z"/>
+                        </svg>
+                        <a href="https://t.me/anna_shatskaia" target="_blank">@anna_shatskaia</a>
+                    </div>
+                </div>
+                <div class="footer-divider"></div>
+                <p class="footer-copyright">© 2025 Психологическая помощь</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

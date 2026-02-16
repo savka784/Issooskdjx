@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Психологическая помощь</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <button class="hamburger-menu" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-links" id="navLinks">
+                <a href="/" class="nav-link active">Главная</a>
+                <a href="/experience.html" class="nav-link">Опыт и образование</a>
+                <div class="nav-item">
+                    <a href="javascript:void(0)" class="nav-link">Направления работы</a>
+                    <div class="nav-dropdown">
+                        <a href="/research.html" class="nav-dropdown-link">Глубинное исследование структуры личности</a>
+                        <a href="/therapy.html" class="nav-dropdown-link">Психоаналитическая терапия взрослых и подростков</a>
+                        <a href="/consultation.html" class="nav-dropdown-link">Консультации взрослых и подростков</a>
+                        <a href="/family.html" class="nav-dropdown-link">Консультирование детско-родительских отношений</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <script>
+        function toggleMenu() {
+            document.getElementById('navLinks').classList.toggle('active');
+        }
+        
+        // Close menu when clicking outside
+        document.addEventListener('click', function(event) {
+            const menu = document.getElementById('navLinks');
+            const hamburger = document.querySelector('.hamburger-menu');
+            if (!menu.contains(event.target) && !hamburger.contains(event.target)) {
+                menu.classList.remove('active');
+            }
+        });
+    </script>
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-overlay"></div>
+            <div class="container">
+                <div class="hero-content">
+                    <h2 class="specialist-title">Психоаналитически ориентированный психолог</h2>
+                    <p class="specialist-subtitle">Когнитивно-поведенческий терапевт</p>
+
+                    <div class="about-content" style="margin: 2rem auto 3rem;">
+                        <div class="about-photo">
+                            <img src="psychologist-photo.png" alt="Анна Шацкая">
+                        </div>
+                        <div class="about-text">
+                            <h3 class="about-title">Анна Шацкая</h3>
+                            <p class="about-description">Клинический психолог</p>
+                            <ul class="about-experience">
+                                <li>Стаж работы: 18 лет</li>
+                                <li>Опыт ведения частной практики в психоаналитически ориентированном и КПТ подходе: 8 лет</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="action-buttons">
+                        <a href="/entry.html" class="btn-appointment">Записаться на прием</a>
+                        <a href="https://t.me/anna_shatskaia" target="_blank" class="btn-telegram">
+                            <svg class="telegram-icon" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.223-.548.223l.188-2.85 5.18-4.68c.223-.198-.054-.308-.346-.11l-6.4 4.03-2.76-.918c-.6-.187-.612-.6.125-.89l10.782-4.156c.5-.18.943.11.78.89z"/>
+                            </svg>
+                            Задать вопрос
+                        </a>
+                    </div>
+
+                    <div class="therapy-description">
+                        <div class="therapy-card">
+                            <p>Основная задача терапии - разрешение эмоциональных и поведенческих проблем, которые возникают из-за бессознательных импульсов страха, вины и других негативных эмоций.</p>
+                            <p>Оказание помощи в избавлении от состояний невроза, тревожно-депрессивных симптомов, фобий, разного рода зависимостей; проживание экзистенциальных кризисов и стрессов.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="reasons-section">
+            <div class="container">
+                <h2 class="reasons-title">Основные причины обращения</h2>
+                <div class="reasons-grid">
+                    <div class="reason-card">
+                        <h3 class="reason-card-title">Эмоциональные расстройства</h3>
+                        <ul class="reason-list">
+                            <li>Агрессивность</li>
+                            <li>Раздражительность</li>
+                            <li>Тревожность</li>
+                            <li>Комплексы</li>
+                            <li>Неуверенность в себе</li>
+                            <li>Чувство вины</li>
+                        </ul>
+                    </div>
+
+                    <div class="reason-card">
+                        <h3 class="reason-card-title">Кризисные состояния</h3>
+                        <ul class="reason-list">
+                            <li>Развод</li>
+                            <li>Разрыв отношений</li>
+                            <li>Расставание</li>
+                            <li>Одиночество</li>
+                            <li>Смерть близкого</li>
+                            <li>Стресс</li>
+                            <li>Переезд</li>
+                        </ul>
+                    </div>
+
+                    <div class="reason-card">
+                        <h3 class="reason-card-title">Проблемы взаимоотношений</h3>
+                        <ul class="reason-list">
+                            <li>Конфликты в семье</li>
+                            <li>Проблемы детско-родительских взаимоотношений</li>
+                        </ul>
+                    </div>
+
+                    <div class="reason-card">
+                        <h3 class="reason-card-title">Психосоматика</h3>
+                        <ul class="reason-list">
+                            <li>Психосоматические заболевания</li>
+                            <li>Панические атаки</li>
+                            <li>Хроническая усталость</li>
+                            <li>Нарушения сна</li>
+                            <li>Прокрастинация</li>
+                        </ul>
+                    </div>
+
+                    <div class="reason-card">
+                        <h3 class="reason-card-title">Зависимости</h3>
+                        <ul class="reason-list">
+                            <li>Различные виды зависимостей</li>
+                        </ul>
+                    </div>
+
+                    <div class="reason-card">
+                        <h3 class="reason-card-title">Фобии и страхи</h3>
+                        <ul class="reason-list">
+                            <li>Различные виды фобий</li>
+                            <li>Иррациональные страхи</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <h3 class="footer-title">Контакты</h3>
+                <div class="footer-contacts">
+                    <div class="footer-contact-item">
+                        <svg class="footer-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                        </svg>
+                        <a href="mailto:anya_7007@mail.ru">anya_7007@mail.ru</a>
+                    </div>
+                    <div class="footer-contact-item">
+                        <svg class="footer-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.223-.548.223l.188-2.85 5.18-4.68c.223-.198-.054-.308-.346-.11l-6.4 4.03-2.76-.918c-.6-.187-.612-.6.125-.89l10.782-4.156c.5-.18.943.11.78.89z"/>
+                        </svg>
+                        <a href="https://t.me/anna_shatskaia" target="_blank">@anna_shatskaia</a>
+                    </div>
+                </div>
+                <div class="footer-divider"></div>
+                <p class="footer-copyright">© 2025 Психологическая помощь</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

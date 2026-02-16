@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Опыт и образование - Психологическая помощь</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <button class="hamburger-menu" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-links" id="navLinks">
+                <a href="/" class="nav-link">Главная</a>
+                <a href="/experience.html" class="nav-link active">Опыт и образование</a>
+                <div class="nav-item">
+                    <a href="javascript:void(0)" class="nav-link">Направления работы</a>
+                    <div class="nav-dropdown">
+                        <a href="/research.html" class="nav-dropdown-link">Глубинное исследование структуры личности</a>
+                        <a href="/therapy.html" class="nav-dropdown-link">Психоаналитическая терапия взрослых и подростков</a>
+                        <a href="/consultation.html" class="nav-dropdown-link">Консультации взрослых и подростков</a>
+                        <a href="/family.html" class="nav-dropdown-link">Консультирование детско-родительских отношений</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <script>
+        function toggleMenu() {
+            document.getElementById('navLinks').classList.toggle('active');
+        }
+        
+        // Close menu when clicking outside
+        document.addEventListener('click', function(event) {
+            const menu = document.getElementById('navLinks');
+            const hamburger = document.querySelector('.hamburger-menu');
+            if (!menu.contains(event.target) && !hamburger.contains(event.target)) {
+                menu.classList.remove('active');
+            }
+        });
+    </script>
+
+    <main>
+        <section class="experience-section">
+            <div class="container">
+                <h1 class="experience-title">Опыт и образование</h1>
+
+                <div class="experience-card">
+                    <h2 class="experience-subtitle">Список оказываемых услуг в индивидуальной форме:</h2>
+                    <ul class="experience-list">
+                        <li>Глубинное исследование структуры личности</li>
+                        <li>Психоаналитическая и КПТ терапия взрослых и подростков</li>
+                    </ul>
+                </div>
+
+                <div class="experience-card">
+                    <h2 class="experience-subtitle">Образование:</h2>
+                    <ul class="experience-list education-list">
+                        <li>НОУ ВПО «Московский институт психоанализа» <br>Профиль: Прикладной психоанализ и психоаналитическое консультирование</li>
+                        <li>НОУ ВПО «Московский институт психоанализа» <br>Квалификация: Клинический психолог</li>
+                        <li>Московский гештальт институт <br>Специальность: Гештальт-терапевт</li>
+                        <li>МГОПУ им. Шолохова <br>Специальность: Психолог, преподаватель психологии</li>
+                    </ul>
+                </div>
+
+                <div class="experience-card">
+                    <h2 class="experience-subtitle">Дополнительное образование:</h2>
+                    
+                    <h3 class="experience-subsection">Коррекционные программы:</h3>
+                    <ul class="experience-list">
+                        <li>«Основы нейропсихологической коррекции по методу замещающего онтогенеза»</li>
+                        <li>«Гештальт-терапия в работе с детьми»</li>
+                        <li>«Метод кросс-коучинг. Решение проблемного поведения подростков через консультирование родителей»</li>
+                    </ul>
+
+                    <h3 class="experience-subsection">Повышение квалификации:</h3>
+                    <ul class="experience-list">
+                        <li>«Теория и технология развития социальных компетенций учащихся начальной школы. Диагностика Джин 7+»</li>
+                        <li>НОУ ВПО «Московский институт психоанализа: «Психосоматическое здоровье»</li>
+                        <li>«Клинический подход в работе с лицами, имеющими ограниченные возможности здоровья»</li>
+                        <li>Развитие социальных компетенций с подростками по программе «Жизненные навыки»</li>
+                    </ul>
+                </div>
+
+                <div class="experience-card">
+                    <h2 class="experience-subtitle">Дипломы и сертификаты</h2>
+                    <div class="diplomas-gallery">
+                        <div class="diploma-item">
+                            <img src="/attached_assets/IMG_9617_1764969149494.jpeg" alt="Диплом магистра">
+                        </div>
+                        <div class="diploma-item">
+                            <img src="/attached_assets/IMG_9618_1764969149493.jpeg" alt="Диплом о профессиональной переподготовке">
+                        </div>
+                        <div class="diploma-item">
+                            <img src="/attached_assets/IMG_9619_1764969149493.jpeg" alt="Диплом">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <h3 class="footer-title">Контакты</h3>
+                <div class="footer-contacts">
+                    <div class="footer-contact-item">
+                        <svg class="footer-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                        </svg>
+                        <a href="mailto:anya_7007@mail.ru">anya_7007@mail.ru</a>
+                    </div>
+                    <div class="footer-contact-item">
+                        <svg class="footer-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.223-.548.223l.188-2.85 5.18-4.68c.223-.198-.054-.308-.346-.11l-6.4 4.03-2.76-.918c-.6-.187-.612-.6.125-.89l10.782-4.156c.5-.18.943.11.78.89z"/>
+                        </svg>
+                        <a href="https://t.me/anna_shatskaia" target="_blank">@anna_shatskaia</a>
+                    </div>
+                </div>
+                <div class="footer-divider"></div>
+                <p class="footer-copyright">© 2025 Психологическая помощь</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
